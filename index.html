@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A romantic love message for Noshiiii – forever yours, forever mine." />
+    <title>Noshiiii ❤️ – My Love, My Life</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Dancing+Script:wght@600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+
+    <!-- Cursor Heart Trail -->
+    <div id="cursor-glow"></div>
+
+    <!-- Particle Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Music Control -->
+    <div id="music-control" title="Toggle Music">
+      <div id="music-icon">🎵</div>
+      <div id="music-bars">
+        <span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════════
+         HERO SECTION
+    ══════════════════════════════════════════ -->
+    <section id="hero">
+      <div class="hero-bg-gradient"></div>
+
+      <!-- Floating 3D Hearts -->
+      <div class="floating-hearts-container" id="floating-hearts"></div>
+
+      <div class="hero-content">
+        <img src="/cute-cartoon.png" alt="Cute 3D Cartoon" class="hero-cartoon animate-fade-up" />
+        <p class="hero-eyebrow animate-fade-up delay-1">A message from the heart ❤️</p>
+        <h1 class="hero-title animate-fade-up delay-2">
+          <span class="glow-text" id="typed-text"></span>
+          <span class="cursor-blink">|</span>
+        </h1>
+        <p class="hero-subtitle animate-fade-up delay-3">
+          Every heartbeat whispers your name, every breath is a prayer for your happiness.
+        </p>
+        <div class="hero-actions animate-fade-up delay-4">
+          <button id="surprise-btn" class="btn-surprise">
+            <span class="btn-text">Click for a Surprise ❤️</span>
+            <span class="btn-shimmer"></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <span>Scroll</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         HEARTS EXPLOSION OVERLAY
+    ══════════════════════════════════════════ -->
+    <div id="explosion-overlay" class="hidden">
+      <div id="explosion-hearts"></div>
+      <div id="hidden-message" class="hidden-message">
+        <button id="close-overlay" class="close-btn">✕</button>
+        <div class="hidden-message-inner">
+          <div class="hidden-msg-icon">💖</div>
+          <h2>You are my everything</h2>
+          <p>In a world full of chaos, you are my calm. In a life full of noise, you are my melody. You make every ordinary moment extraordinary just by being in it.</p>
+          <p class="quote">"I love you not only for what you are, but for what I am when I am with you."</p>
+          <div class="hidden-hearts-row">💕 💗 💓 💞 💝</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════════
+         MEMORIES / GALLERY SECTION
+    ══════════════════════════════════════════ -->
+    <section id="memories" class="section">
+      <div class="section-header">
+        <p class="section-eyebrow">Our Beautiful Moments</p>
+        <h2 class="section-title">A Million Words in a Glance</h2>
+        <div class="title-divider"><span>✨</span></div>
+      </div>
+
+      <div class="gallery-container">
+        <div class="polaroid p-1">
+          <div class="polaroid-inner">
+            <img src="/noshii.jpeg" alt="Noshiii Memory 1" />
+            <div class="polaroid-caption">My Sunshine ❤️</div>
+          </div>
+        </div>
+        <div class="polaroid p-2">
+          <div class="polaroid-inner">
+            <img src="/noshii1.jpeg" alt="Noshiii Memory 2" />
+            <div class="polaroid-caption">Perfect Smile ✨</div>
+          </div>
+        </div>
+        <div class="polaroid p-3">
+          <div class="polaroid-inner">
+            <img src="/noshii2.jpeg" alt="Noshiii Memory 3" />
+            <div class="polaroid-caption">Forever Mine 💕</div>
+          </div>
+        </div>
+        <div class="polaroid p-4">
+          <div class="polaroid-inner">
+            <img src="/noshii3.jpeg" alt="Noshiii Memory 4" />
+            <div class="polaroid-caption">Angel Eyes 🌹</div>
+          </div>
+        </div>
+        <div class="polaroid p-5">
+          <div class="polaroid-inner">
+            <img src="/noshii4.jpeg" alt="Noshiii Memory 5" />
+            <div class="polaroid-caption">My Whole World 🌍</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         LOVE TIMELINE SECTION
+    ══════════════════════════════════════════ -->
+    <section id="timeline" class="section">
+      <div class="section-header">
+        <p class="section-eyebrow">Our Journey</p>
+        <h2 class="section-title">Why I Love You</h2>
+        <div class="title-divider"><span>❤️</span></div>
+      </div>
+
+      <div class="timeline-container">
+
+        <div class="timeline-card" data-index="0">
+          <div class="card-icon">🌅</div>
+          <div class="card-body">
+            <h3>Every Morning</h3>
+            <p>Waking up knowing you exist in this world makes every morning the most beautiful beginning. You are my first thought and my last dream.</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="timeline-card" data-index="1">
+          <div class="card-icon">🌙</div>
+          <div class="card-body">
+            <h3>Every Night</h3>
+            <p>The stars shine brighter knowing they light your path. I count them and wish on each one — every wish is you, every prayer is your smile.</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="timeline-card" data-index="2">
+          <div class="card-icon">💫</div>
+          <div class="card-body">
+            <h3>Your Laughter</h3>
+            <p>Your laughter is the most beautiful sound in the universe. It heals what is broken, it warms what is cold, it lights up what is dark.</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="timeline-card" data-index="3">
+          <div class="card-icon">🤍</div>
+          <div class="card-body">
+            <h3>Your Kindness</h3>
+            <p>You have a heart so pure and so gentle. The world becomes a better place in every room you walk into. You are love personified.</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="timeline-card" data-index="4">
+          <div class="card-icon">🌹</div>
+          <div class="card-body">
+            <h3>Forever Promise</h3>
+            <p>Through every season, every storm, every sunset — my love for you only grows deeper. You are not just my love, you are my home.</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="timeline-card" data-index="5">
+          <div class="card-icon">♾️</div>
+          <div class="card-body">
+            <h3>Infinity & Beyond</h3>
+            <p>If forever is a place, I want to spend it with you. If love is a journey, you are my every destination. Noshiiii, you are my life and my love.</p>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         PARALLAX QUOTE SECTION
+    ══════════════════════════════════════════ -->
+    <section id="parallax-quote" class="parallax-section">
+      <div class="parallax-bg"></div>
+      <div class="parallax-content">
+        <div class="big-quote">"</div>
+        <p class="parallax-text">You are the poem I never knew how to write, and this life is the story I have always wanted to tell.</p>
+        <div class="parallax-author">— Always yours ❤️</div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         FOOTER
+    ══════════════════════════════════════════ -->
+    <footer id="footer">
+      <div class="footer-content">
+        <div class="heartbeat-container">
+          <svg viewBox="0 0 600 100" class="heartbeat-svg" xmlns="http://www.w3.org/2000/svg">
+            <polyline id="heartbeat-line" points="0,50 60,50 80,20 100,80 120,10 140,90 160,50 220,50 240,30 260,70 280,50 340,50 360,20 380,80 400,10 420,90 440,50 600,50" />
+          </svg>
+        </div>
+        <h2 class="footer-title">Forever Yours ❤️</h2>
+        <p class="footer-subtitle">Noshiiii, you are my life and my love. Today, tomorrow, always.</p>
+        <div class="footer-hearts">
+          <span class="footer-heart">💖</span>
+          <span class="footer-heart">💗</span>
+          <span class="footer-heart">❤️</span>
+          <span class="footer-heart">💗</span>
+          <span class="footer-heart">💖</span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
